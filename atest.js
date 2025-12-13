@@ -8,5 +8,5 @@
 // @match        https://*.algotest.in/*
 // @icon         data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 // @run-at       document-idle
-// @require      https://raw.githubusercontent.com/itspocx/atest/refs/heads/main/update.js?v=2
+// @require      https://raw.githubusercontent.com/skyracer85/atest/refs/heads/main/update.js?v=2
 // ==/UserScript==
