@@ -7,6 +7,7 @@
 // @match        https://algotest.in/*
 // @match        https://*.algotest.in/*
 // @run-at       document-idle
+// @require      file:///C:/SAPDevelop/dev_source/Chrome Extension/tampermonkey-scripts/AlgoTest/v3/AlgoTest_Year.js
 // ==/UserScript==
 
 (function () {
@@ -196,6 +197,9 @@
      * MAIN HANDLER
      *********************************************************/
     function BacktestHandler() {
+        window.scrollTo = window.scrollBy = () => { };
+        Element.prototype.scrollIntoView = () => { };
+
         if (!isValidPage()) {
             showPanel(false);
             return;
