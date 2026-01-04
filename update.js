@@ -132,6 +132,7 @@
      * RESULT HANDLING
      *********************************************************/
     function showResult(el) {
+        UpdateResult();
         return;
         if (panelHiddenByUser) return;
         content.innerHTML = "";
