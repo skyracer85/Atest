@@ -133,7 +133,6 @@
      *********************************************************/
     function showResult(el) {
         UpdateResult();
-        return;
         if (panelHiddenByUser) return;
         content.innerHTML = "";
         content.appendChild(el.cloneNode(true));
